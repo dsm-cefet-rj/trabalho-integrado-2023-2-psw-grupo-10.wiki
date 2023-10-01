@@ -1,4 +1,4 @@
-                                       Desenvolvimento do software de gestão comercial
+                                       Desenvolvimento do Software de Gestão Comercial
 
 
 
@@ -62,9 +62,7 @@ vencidos, não é necessário fazer o registro no software, só precisa que algu
           
 5.	 Risco Geral do Projeto
 
-             O primeiro risco é a complexidade do desenvolvimento do software, em que há um impacto médio para que o sistema seja implementado da
- 
-forma mais eficiente possível.
+ O primeiro risco é a complexidade do desenvolvimento do software, em que há um impacto médio para que o sistema seja implementado da forma mais eficiente possível.
 
 O segundo risco é inerente à segurança dos dados dos clientes, no quesito de perda de dados, e possíveis vazamentos. O impacto é alto, pois é um
  
