@@ -1,4 +1,4 @@
-                                           Desenvolvimento do Sistema de Gestão Comercial
+                                           
 
 
 
@@ -7,7 +7,27 @@
 
 
 
-                                                        Business Case
+
+
+
+
+
+
+
+
+
+
+
+                                        Desenvolvimento do Sistema de Gestão Comercial
+
+
+
+
+
+
+
+
+                                                    Business Case
  
 
 
@@ -57,8 +77,6 @@ Sumário Executivo
 
 O presente Business Case é destinado a analisar a criação do projeto de desenvolvimento do sistema de gestão comercial. A empresa vem gastando muitos recursos financeiros com licenças de Software, para manter todo o funcionamento tecnológico. Esse gasto está presente tanto em vendas de forma online quanto de forma presencial. Também há os gastos com recursos para manter o sistema que organiza o que pode ou não ser vendido, que manipula salário dos funcionários e até o controle das mercadorias que cada funcionário é responsável. Ainda há a preocupação em gastar os recursos para manter o Software sempre atualizando o quanto de mercadorias há no estoque da empresa.
 
-
- 
 Necessidade
 
 Nossa empresa atua na área de desenvolvimento de softwares, e no suporte e uso contínuo dos sistemas. Vamos atuar na elaboração de um Software para uma farmácia.
@@ -84,9 +102,13 @@ Custos
 Os principais custos do projeto são:
 
 ●	Desenvolvimento
+
 ●	Infraestrutura de TI
+
 ●	Manutenção do software
+
 ●	Suporte
+
 ●	Marketing
 
 Podemos estimar os custos no seguinte 
