@@ -55,20 +55,14 @@ O sistema deve está funcionando de forma coerente de acordo com a sua proposta.
 4.	 Descrição de Alto nível do Projeto e Seus Limites
 
 Não é necessário haver nos limites do projeto a parte do estabelecimento que cada atendente é responsável pelo atendimento. Apesar da exigência da 
-
-receita para venda de algumas mercadorias, não é necessário o armazenamento de todas as informações contidas na receita. Em caso de produtos 
-
-não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o produto por outro que esteja apto.                                  
+receita para venda de algumas mercadorias, não é necessário o armazenamento de todas as informações contidas na receita. Em caso de produtos não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o produto por outro que esteja apto.                                  
           
 5.	 Risco Geral do Projeto
 
  O primeiro risco é a complexidade do desenvolvimento do software, em que há um impacto médio para que o sistema seja implementado da forma mais eficiente possível.
 
 O segundo risco é inerente à segurança dos dados dos clientes, no quesito de perda de dados, e possíveis vazamentos. O impacto é alto, pois é um
- 
-imprevisto que pode causar em perda de dados dos clientes, questões judiciais e perda da confiança da empresa, mas o risco é baixo, pois a empresa 
-
-já está preparada para este tipo de serviço. Também existe a mitigação de ter uma equipe de TI que mantenha a operacionalidade e segurança da infraestrutura.
+ imprevisto que pode causar em perda de dados dos clientes, questões judiciais e perda da confiança da empresa, mas o risco é baixo, pois a empresa já está preparada para este tipo de serviço. Também existe a mitigação de ter uma equipe de TI que mantenha a operacionalidade e segurança da infraestrutura.
 
 O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto é alto, pois infere em custos de produção sem retorno, a probabilidade é baixa, pois é possível mitigar esse risco com uma estratégia de marketing.
 
