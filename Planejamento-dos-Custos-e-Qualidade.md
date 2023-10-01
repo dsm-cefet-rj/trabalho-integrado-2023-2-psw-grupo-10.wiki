@@ -25,5 +25,22 @@
 
 
 
+Ferramentas Utilizadas
+
+ Comunicação entre as áreas foi feito pelo Microsoft Teams.
+
+ Sistema de controle das atividades do projeto foi pelo ProjectLibre.
+
+ Software da estrutura Análitica do projeto foi feito pelo LucidChart.
+
+ Banco de Dados (SQL Server).
+
+ Software de construção do software utilizado foi o Visual Studio Code.
+
+ O gerente testa se foi aprovado o processo logo após a finalização de uma tarefa. Isso ocorre 
+devido ao fato da funcionalidade ser implementada e a tarefa finalizada.
+
+ Se não houver aprovação, o problema é sinalizado por quem está testando. Assim, o 
+problema é corrigido pelo programador e outra vez testado pelo gerente.
 
 
