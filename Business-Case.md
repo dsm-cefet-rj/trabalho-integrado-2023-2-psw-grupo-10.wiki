@@ -91,13 +91,12 @@ Os principais custos do projeto são:
 
 ●	Marketing
 
-Podemos estimar os custos no seguinte 
 
 Benefícios
 
 O primeiro benefício é o capital dos clientes que utilizarão os softwares.
 
-Outro benefício é o conhecimento maior do comportamento dos clientes, o que pode gerar melhores decisões estratégicas na empresa no futuro.
+Outro benefício é o conhecimento maior do comportamento dos clientes, o que pode gerar melhores decisões estratégicas para empresa no futuro.
 
 Riscos
 
