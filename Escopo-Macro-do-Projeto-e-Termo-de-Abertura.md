@@ -105,7 +105,7 @@ O cronograma está em meses, a partir do início do projeto
 
 O gerente de Projeto designado que terá responsabilidades e nível de autoridade é o Rafael.
 
-11.	Critérios de aceitação e término do projeto
+12.	Critérios de aceitação e término do projeto
 
 Os principais critérios de aceitação e término do projeto são:
 
@@ -115,7 +115,7 @@ Os principais critérios de aceitação e término do projeto são:
 
 ●	A equipe de suporte de TI conhecer os recursos do sistema, bem como os procedimentos de resolução de problema mais comuns
 
-12.	Recursos disponíveis
+13.	Recursos disponíveis
 
 Os principais recursos da empresa:
 
