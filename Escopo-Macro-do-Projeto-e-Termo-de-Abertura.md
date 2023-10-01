@@ -46,7 +46,7 @@ O sistema deve está funcionando de forma coerente de acordo com a sua proposta.
 
 -  É de fundamental importância que o sistema tenha opções de armazenamento dos valores vendidos das mercadorias.
 
-- O sistema deve ter o controle dos medicamentos que só podem ser vendidos com receita médica.
+- O sistema deve ter o controle sobre mercadorias que só podem ser vendidos com receita de um profissional especializado.
 
 - O software deve ser capaz de emitir um alerta, quando determinada mercadoria estiver com o estoque esgotado.
 
@@ -54,11 +54,11 @@ O sistema deve está funcionando de forma coerente de acordo com a sua proposta.
 
 4.	 Descrição de Alto nível do Projeto e Seus Limites
 
-Não é necessário haver nos limites do projeto a parte da farmácia que cada atendente é responsável pelo atendimento. Apesar da exigência da 
+Não é necessário haver nos limites do projeto a parte do estabelecimento que cada atendente é responsável pelo atendimento. Apesar da exigência da 
 
-receita para venda de alguns medicamentos, não é necessário o armazenamento de todas as informações contidas na receita. Em caso de produtos 
+receita para venda de algumas mercadorias, não é necessário o armazenamento de todas as informações contidas na receita. Em caso de produtos 
 
-vencidos, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o produto vencido por outro novo.                                  
+não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o produto por outro que esteja apto.                                  
           
 5.	 Risco Geral do Projeto
 
