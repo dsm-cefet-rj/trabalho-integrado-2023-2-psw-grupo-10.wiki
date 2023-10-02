@@ -29,7 +29,7 @@ Foi identificado que a empresa de desenvolvimento de softwares pode atuar em uma
 
 Este projeto é o de desenvolvimento desta nova ferramenta.
 
-Tendo o intuito de criar um software que possa viabilizar um melhor funcionamento de algumas farmácias. Procurando tornar o atendimento mais rápido e automatizado aos clientes. Além de tornar mais fácil o trabalho entre os funcionários da empresa. Buscando também oferecer um sistema mais moderno para o trabalho dos funcionários responsáveis pela parte de TI.
+Tendo o intuito de criar um software que possa viabilizar um melhor funcionamento de um site serviços e empregos freelancer. Procurando tornar o atendimento mais rápido e automatizado aos clientes. Além de tornar mais fácil o trabalho entre os funcionários da empresa. Buscando também oferecer um sistema mais moderno para o trabalho dos funcionários responsáveis pela parte de TI.
 
 
 2.	 Objetivos Mensuráveis do Projeto e Critérios de Sucesso
@@ -38,9 +38,9 @@ O sistema deve está funcionando de forma coerente de acordo com a sua proposta.
 
 3.	 Requisitos de Alto nível
 
--  O software deve ser capaz de ter um funcionamento para venda de produtos online.
+-  O software deve ser capaz de ter um funcionamento para venda de forma online.
 
--  O software deve ser capaz de ter um funcionamento para venda de produtos de forma presencial.
+-  O software deve ser capaz de ter um funcionamento para venda de forma presencial.
 
 -  O sistema deve possui cadastro de controle dos funcionários.
 
@@ -69,7 +69,7 @@ Os clientes visados são aqueles que necessitam de ofertas de emprego das mais d
 
 7.	 Requisitos Para Aprovação do Projeto
 
-Quem vai decidir o sucesso do projeto é o dono da site. Quem autoriza o encerramento do projeto é o pessoal da diretoria da empresa em conjunto ao dono do site
+Quem vai decidir o sucesso do projeto é o dono da site. Quem autoriza o encerramento do projeto é o pessoal da diretoria da empresa em conjunto ao dono do site.
 
 8.	 Critérios de Término do Projeto
 
