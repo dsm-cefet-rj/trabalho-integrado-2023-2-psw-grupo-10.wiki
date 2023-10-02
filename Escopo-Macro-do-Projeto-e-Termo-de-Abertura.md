@@ -29,7 +29,7 @@ Foi identificado que a empresa de desenvolvimento de softwares pode atuar em uma
 
 Este projeto é o de desenvolvimento desta nova ferramenta.
 
-Tendo o intuito de criar um software que possa viabilizar um melhor funcionamento de um site serviços e empregos freelancer. Procurando tornar o atendimento mais rápido e automatizado aos clientes. Além de tornar mais fácil o trabalho entre os funcionários da empresa. Buscando também oferecer um sistema mais moderno para o trabalho dos funcionários responsáveis pela parte de TI.
+Tendo o intuito de criar um software que possa viabilizar um melhor funcionamento de um site de serviços e empregos freelancer. Procurando tornar o atendimento mais rápido e automatizado aos clientes. Além de tornar mais fácil o trabalho entre os funcionários da empresa. Buscando também oferecer um sistema mais moderno para o trabalho dos funcionários responsáveis pela parte de TI.
 
 
 2.	 Objetivos Mensuráveis do Projeto e Critérios de Sucesso
