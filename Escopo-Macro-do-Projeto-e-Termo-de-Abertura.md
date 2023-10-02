@@ -44,18 +44,15 @@ O sistema deve está funcionando de forma coerente de acordo com a sua proposta.
 
 -  O sistema deve possui cadastro de controle dos funcionários.
 
--  É de fundamental importância que o sistema tenha opções de armazenamento dos valores vendidos das mercadorias.
+-  É de fundamental importância que o sistema tenha opções de armazenamento dos valores vendidos.
 
-- O sistema deve ter o controle sobre mercadorias que só podem ser vendidos com receita de um profissional especializado.
+- O software deve ser capaz de emitir um alerta, quando determinado serviço estiver esgotado.
 
-- O software deve ser capaz de emitir um alerta, quando determinada mercadoria estiver com o estoque esgotado.
-
-- Para que haja um controle dos produtos que estão terminando, é necessário que após a venda, os funcionários façam o registro no sistema.
+- Para que haja um controle dos serviços que terminaram, é necessário que após a venda, os funcionários façam o registro no sistema.
 
 4.	 Descrição de Alto nível do Projeto e Seus Limites
 
-Não é necessário haver nos limites do projeto a parte do estabelecimento que cada atendente é responsável pelo atendimento. Apesar da exigência da 
-receita para venda de algumas mercadorias, não é necessário o armazenamento de todas as informações contidas na receita. Em caso de produtos não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o produto por outro que esteja apto.                                  
+Não é necessário haver nos limites do projeto a parte do estabelecimento que cada atendente é responsável pelo atendimento. Em caso de serviços não aptos para venda, não é necessário fazer o registro no software, só precisa que algum funcionário substitua o serviço por outro que esteja apto.                                  
           
 5.	 Risco Geral do Projeto
 
@@ -68,13 +65,11 @@ O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto �
 
 6.	 Lista de Partes Interessadas Chave
 
-Os clientes visados são aqueles que necessitam de medicamentos, aqueles que necessitam de acessórios de cosméticos e de higiene, de alguns 
-
-suplementos nutricionais e vitamínicos. Uma parte de fundamental importância é o dono da farmácia. Os gerentes da farmácia também são peças chaves.
+Os clientes visados são aqueles que necessitam de medicamentos, aqueles que necessitam de de ofertas de emprego das mais diversas áreas. Uma parte de fundamental importância é o dono de cada oferta de emprego freelancer.
 
 7.	 Requisitos Para Aprovação do Projeto
 
-Quem vai decidir o sucesso do projeto é o dono da farmácia. Quem autoriza o encerramento do projeto é o pessoal da diretoria da empresa em conjunto ao dono da farmácia.
+Quem vai decidir o sucesso do projeto é o dono da site. Quem autoriza o encerramento do projeto é o pessoal da diretoria da empresa em conjunto ao dono do site
 
 8.	 Critérios de Término do Projeto
 
