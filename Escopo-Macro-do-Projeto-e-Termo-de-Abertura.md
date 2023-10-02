@@ -65,7 +65,7 @@ O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto �
 
 6.	 Lista de Partes Interessadas Chave
 
-Os clientes visados são aqueles que necessitam de medicamentos, aqueles que necessitam de de ofertas de emprego das mais diversas áreas. Uma parte de fundamental importância é o dono de cada oferta de emprego freelancer.
+Os clientes visados são aqueles que necessitam de ofertas de emprego das mais diversas áreas. Uma parte de fundamental importância é o dono de cada oferta de emprego freelancer.
 
 7.	 Requisitos Para Aprovação do Projeto
 
