@@ -17,7 +17,6 @@
 
 
 
-Estrutura Analítica de Custos e Riscos
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-10/assets/145867544/e4de79e9-2685-4fb6-912f-8fa513bdb06b)
 
