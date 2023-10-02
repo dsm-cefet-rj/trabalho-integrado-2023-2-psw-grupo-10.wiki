@@ -55,7 +55,7 @@
 
 Sumário Executivo
 
-O presente Business Case é destinado a analisar a criação do projeto de desenvolvimento do sistema de gestão comercial. A empresa vem gastando muitos recursos financeiros com licenças de Software, para manter todo o funcionamento tecnológico. Esse gasto está presente tanto em vendas de forma online quanto de forma presencial. Também há os gastos com recursos para manter o sistema que organiza o que pode ou não ser vendido, que manipula salário dos funcionários e até o controle das mercadorias que cada funcionário é responsável. Ainda há a preocupação em gastar os recursos para manter o Software sempre atualizando o quanto de mercadorias há no estoque da empresa.
+O presente Business Case é destinado a analisar a criação do projeto de desenvolvimento do sistema de gestão comercial. A empresa vem gastando muitos recursos financeiros com licenças de Software, para manter todo o funcionamento tecnológico. Esse gasto está presente em vendas de forma online. Também há os gastos com recursos para manter o sistema que organiza quais serviços estão disponíveis e quais já não possuem mais disponibilidade. Há gastos para que o software tenha funcionalidade de manipular os salários dos funcionários e até o controle dos serviços oferecidos.
 
 Necessidade
 
