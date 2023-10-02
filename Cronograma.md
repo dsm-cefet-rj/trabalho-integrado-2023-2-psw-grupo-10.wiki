@@ -26,7 +26,7 @@
 
 Cronograma de Macros
 
-26/09/23 - Entrega das telas Front-End do aplicativo
+03/10/23 - Entrega das telas Front-End do aplicativo
 
 01/11/23 - Entrega do produto final (Front-End e Back-End).
 
