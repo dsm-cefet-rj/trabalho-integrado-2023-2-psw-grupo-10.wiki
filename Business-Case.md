@@ -59,7 +59,7 @@ O presente Business Case é destinado a analisar a criação do projeto de desen
 
 Necessidade
 
-Nossa empresa atua na área de desenvolvimento de softwares, e no suporte e uso contínuo dos sistemas. Vamos atuar na elaboração de um Software para um site de Freelancer, pessoas que estão em busca de oportunidades de emprego.
+A empresa atua na área de desenvolvimento de softwares, e no suporte e uso contínuo dos sistemas. Ocorrerá uma atuação na elaboração de um Software para um site de Freelancer, que haverá a oferta e procura por serviços variados, além de pessoas que estão em busca de oportunidades de emprego.
 
 Para que a empresa possa se manter competitiva, deve-se reconhecer a necessidade de empreender em novas áreas, para aumentar a base de clientes de nossa empresa, e, assim, aumentar os lucros e manter a saúde financeira.
 
